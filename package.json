@@ -1,7 +1,7 @@
 {
   "name": "ng-generic-pipe",
   "version": "22.0.0",
-  "description": "Generic pipe for Angular application for use a component method into component template.",
+  "description": "Call a component method from an Angular template as a pure pipe, so it does not run again at every change detection.",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/nigrosimone/ng-generic-pipe.git"
@@ -14,7 +14,9 @@
     "method",
     "function",
     "memoize",
-    "change-detection"
+    "change-detection",
+    "pure-pipe",
+    "performance"
   ],
   "author": "Simone Nigro <nigro.simone@gmail.com>",
   "license": "MIT",

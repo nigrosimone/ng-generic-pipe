@@ -21,6 +21,16 @@ See the [stackblitz demo](https://stackblitz.com/github/nigrosimone/ng-generic-p
 ✅ Strong type check<br>
 ✅ Only 751 byte (minified, with gzip compression)<br>
 
+## When to use it
+
+Use it when a template calls a component method with arguments, and you do not want to run it at every change detection. It runs again only when an argument changes, and you do not have to write a pipe class for each method.
+
+Do not use it when:
+
+- the value comes only from signals: use `computed()`
+- the method reads a state that is not in its arguments: a pure pipe does not see that change
+- more components need the same function: write a normal pure pipe
+
 ## Get Started
 
 *Step 1*: install `ng-generic-pipe`
