@@ -1,4 +1,10 @@
-# NgGenericPipe [![Build Status](https://github.com/nigrosimone/ng-generic-pipe/actions/workflows/node.js.yml/badge.svg?branch=main)](https://github.com/nigrosimone/ng-generic-pipe/actions/workflows/node.js.yml) [![NPM version](https://img.shields.io/npm/v/ng-generic-pipe.svg)](https://www.npmjs.com/package/ng-generic-pipe)
+# NgGenericPipe
+
+[![npm version](https://img.shields.io/npm/v/ng-generic-pipe)](https://www.npmjs.com/package/ng-generic-pipe)
+[![npm downloads](https://img.shields.io/npm/dm/ng-generic-pipe)](https://www.npmjs.com/package/ng-generic-pipe)
+[![Tests](https://github.com/nigrosimone/ng-generic-pipe/actions/workflows/node.js.yml/badge.svg?branch=main)](https://github.com/nigrosimone/ng-generic-pipe/actions/workflows/node.js.yml)
+[![Angular](https://img.shields.io/npm/dependency-version/ng-generic-pipe/peer/@angular/core?label=Angular)](https://angular.dev)
+[![License](https://img.shields.io/npm/l/ng-generic-pipe)](./LICENSE)
 
 Generic pipe for Angular application for use a component method into component template.
 
